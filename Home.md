@@ -1,1 +1,1 @@
-Yet Another Wiki!
+Prompting Guides!
